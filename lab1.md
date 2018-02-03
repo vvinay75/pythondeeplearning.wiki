@@ -3,13 +3,11 @@
 ###  **Author:**
 * VINAYCHANDRA VASAMSETTI
 * CLASS ID:52
- ### **objective:**
+### **objective:**
 to perform basic operations in python
 ### **feautures:**
-easy understandable
-fast
-
-### **Input/output**
+Easy understandable
+Fast
 
 ### `TASK1`
 ***
@@ -65,7 +63,7 @@ used intersection funcyion to find common students,used union and difference fun
 
 **# deployment:**
 
-used pycharm community edition to write my programs then run it on console.
+Used Pycharm Community Edition to write my programs in PYTHON 3.6 then run it on console.
 
 **# limitations**
 speed
