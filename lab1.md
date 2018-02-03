@@ -1,8 +1,8 @@
 **# lab assignment1**
 
 ###  **Author:**
-* 1. VINAYCHANDRA VASAMSETTI
-* 1. CLASS ID:52
+* VINAYCHANDRA VASAMSETTI
+* CLASS ID:52
  ### **objective:**
 to perform basic operations in python
 ### **feautures:**
