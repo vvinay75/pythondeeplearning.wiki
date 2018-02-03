@@ -1,16 +1,16 @@
 **# lab assignment1**
 
-# **Author:**
+###  **Author:**
 Vinay chandra vasamsetti
 class id-52
 
-# **objective:**
+### **objective:**
 to perform basic operations in python
-# **feautures:**
+### **feautures:**
 easy understandable
 fast
 
-# **Input/output**
+### **Input/output**
 
 ### `TASK1`
 ***
@@ -21,7 +21,7 @@ output:
 
 
 codesnippet:
-
+![](https://github.com/vvinay75/pythondeeplearning/blob/master/LABASSIGN-1/Screenshots/fs1.PNG?raw=true)
 here i have wrote an while loop and used re package and searched over the mentioned feautures.
 
 
