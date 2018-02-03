@@ -58,7 +58,7 @@ Output:
 
 Codesnippet:
 ![](https://github.com/vvinay75/pythondeeplearning/blob/master/LABASSIGN-1/Screenshots/ftas1.PNG?raw=true)
-used intersection funcyion to find common students,used union and difference functions to find the not common students.
+used intersection function to find common students,used union and difference functions to find the not common students.
 
 
 ## **Deployment:**
