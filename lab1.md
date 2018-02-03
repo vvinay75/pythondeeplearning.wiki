@@ -40,7 +40,8 @@ compared length of words in a sentence and found longest one then used middle wo
 
 
 
-task3:
+### `TASK3`
+***
  Pythonprogram to find triplets in the list which gives the sum of zero
 
 output:
@@ -51,7 +52,8 @@ codesnippet:
 used three for loops and found out the sum whose sum is zero.
 ![](https://github.com/vvinay75/pythondeeplearning/blob/master/LABASSIGN-1/Screenshots/thas1.PNG?raw=true)
 
-task4:
+### `TASK4`
+***
 The list of students who are attending both the classes. Also find the list of students who are not common in both the classes. Print it
 
 output:
