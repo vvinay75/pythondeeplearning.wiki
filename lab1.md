@@ -1,13 +1,13 @@
-## **lab assignment1**
+## **Lab Assignment1**
 
 ###  **Author:**
 * VINAYCHANDRA VASAMSETTI
 * CLASS ID:52
-### **objective:**
-to perform basic operations in python
-### **feautures:**
-Easy understandable
-Fast
+### **Objective:**
+To perform basic operations in python
+### **Feautures:**
+* Easy understandable
+* Fast
 
 ### `TASK1`
 ***
