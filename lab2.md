@@ -1,9 +1,13 @@
-Author:
-•	VINAYCHANDRA VASAMSETTI
-•	CLASS ID:52
-Objective:
-•	To perform basic operations in python
-Configuration :   
+## `Author:`
+***
+* VINAYCHANDRA VASAMSETTI
+* CLASS ID:52
+## `Objective:`
+***
+* To perform basic operations in python
+## `Configuration :  `
+***
+ 
 •	Python 3.6.4
 •	IDE: JetBrains PyCharm community Edition 2017.3.3
 Features:
