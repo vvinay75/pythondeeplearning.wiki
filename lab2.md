@@ -13,18 +13,26 @@ Features:
 
 TASK1
 DICTIONARY FOR BOOK STORE
-Output :        
+Output :  
+![](https://github.com/vvinay75/pythondeeplearning/blob/master/LABASSIGN-2/Documentation/vinay1output.PNG)      
 
 Codesnippet:
  
 Here in this program, I have defined two input values for range one as minim and maxim. And used these points as values to find their bookname in the dictionary and print the output in the given range..
+![](https://github.com/vvinay75/pythondeeplearning/blob/master/LABASSIGN-2/Documentation/vinay1.PNG)
 
 TASK2
 PHONEDETAILS LIST
 Output:      
+![](https://github.com/vvinay75/pythondeeplearning/blob/master/LABASSIGN-2/Documentation/vinay2output.PNG)
+![](https://github.com/vvinay75/pythondeeplearning/blob/master/LABASSIGN-2/Documentation/vinay2output1.PNG)
+![](https://github.com/vvinay75/pythondeeplearning/blob/master/LABASSIGN-2/Documentation/vinay2output2.PNG)
+![](https://github.com/vvinay75/pythondeeplearning/blob/master/LABASSIGN-2/Documentation/vinay2output3.PNG)
+![](https://github.com/vvinay75/pythondeeplearning/blob/master/LABASSIGN-2/Documentation/vinay2output4.PNG)
+![](https://github.com/vvinay75/pythondeeplearning/blob/master/LABASSIGN-2/Documentation/vinay2output5.PNG)
 Codesnippet:
  
- 
+ ![](https://github.com/vvinay75/pythondeeplearning/blob/master/LABASSIGN-2/Documentation/vinay2.PNG)
 
 Implementation:
 In the above program I have taken variable v for phone details and two lists to store the details by running the iterative for loop where it will ask the details from the user and the updated details will be displayed by selecting the options which is involved in if condition. Based On the condition like a(displays contact by name),b(displays contact details by number),c(can edit the contact details),d(exit from the list) it will display the user choice results.
@@ -34,17 +42,20 @@ In the above program I have taken variable v for phone details and two lists to 
 TASK 3
 STUDENT MANAGEMENT SYSTEM
 Output: 
- 
 
- 
- 
+ ![](https://github.com/vvinay75/pythondeeplearning/blob/master/LABASSIGN-2/Documentation/vinay3output.PNG)
+![](https://github.com/vvinay75/pythondeeplearning/blob/master/LABASSIGN-2/Documentation/vinay3output1.PNG)
+![](https://github.com/vvinay75/pythondeeplearning/blob/master/LABASSIGN-2/Documentation/vinay3output2.PNG)
 
 
 Codesnippet :
  
 
  
-
+ ![](https://github.com/vvinay75/pythondeeplearning/blob/master/LABASSIGN-2/Documentation/vinay3.PNG)
+![](https://github.com/vvinay75/pythondeeplearning/blob/master/LABASSIGN-2/Documentation/vinay3.1.PNG)
+![](https://github.com/vvinay75/pythondeeplearning/blob/master/LABASSIGN-2/Documentation/vinay3.2.PNG)
+ ![](https://github.com/vvinay75/pythondeeplearning/blob/master/LABASSIGN-2/Documentation/vinay3.3.PNG)
  
 
  
@@ -62,9 +73,10 @@ I have done Student enrollment system from the given choice, here in my code I h
 TASK4
 RAMDOM VECTOR
 Output:
- 
+ ![](https://github.com/vvinay75/pythondeeplearning/blob/master/LABASSIGN-2/Documentation/vinay4output.PNG)
 
 Codesnippet:  
+![](https://github.com/vvinay75/pythondeeplearning/blob/master/LABASSIGN-2/Documentation/vinay4.PNG)
 Implementation:
 Here I have set the packages like numpy  and randit for generating random values of an array. Here I am printing the array using this package and print the  high frequency word from the array as per the output.
 
