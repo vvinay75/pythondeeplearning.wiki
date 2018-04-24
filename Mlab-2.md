@@ -55,14 +55,11 @@ Stored Checkpoints: 5 of the last checkpoints retained
 
 ### `Evaluation`Graph`  & Discussion`
 ***
-![](https://github.com/vvinay75/pythondeeplearning/blob/master/DL_LABASSIGN-2/Documentation/tensorboard1.png?raw=true)
-
  The structure of the CNN is consistent with the in-class example since our objective was to observe how well the same CNN would perform when classifying between multiple distinct classes.  
 
 ### `Accuracy`
 ***
-
-
+![](https://github.com/vvinay75/pythondeeplearning/blob/master/DL_LABASSIGN-2/Documentation/tensorboard1.png?raw=true)
  It is expected that the test accuracy will be much lower than the training accuracy but our results show a significant difference between the two. The training accuracy achieves adequate rates while the test accuracy is nowhere near acceptable.
 
 ### `Loss`
