@@ -5,7 +5,7 @@ DEEPLEARNING ASSIGNMENT 2
 ***
 
 
-###`Introduction`
+`### Introduction`
 ***
 In class, we learned about the properties of convolutional neural networks (CNN) and how one can be used to create a text classifier that can determine which of two classes a given line of text belongs to. This binary classification of text can be very useful in the real world, such as when companies wish to classify tweets regarding the company as being either positive or negative. Knowing how useful binary text classification can be, the next question must be whether classifying text into one of many categories can be just as useful. The purpose of this lab is to explore the idea of multi-class classification using a CNN and its implementation in Tensorflow.
 
