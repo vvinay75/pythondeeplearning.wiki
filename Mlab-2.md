@@ -65,7 +65,7 @@ Stored Checkpoints: 5 of the last checkpoints retained
 ### `Loss`
  
 ***
-
+![](https://github.com/vvinay75/pythondeeplearning/blob/master/DL_LABASSIGN-2/Documentation/tensorboard2.png?raw=true)
 The training loss appears to show a desirable effect by starting high, as expected, and quickly decreasing before leveling off to an almost static rate. However, the test loss shows a much less desirable result. While the test loss does decrease in the beginning, it quickly reaches its lowest point, which is still very high, before beginning to increase. This shows that our network is not improving with more and more iterations and that some parameters need to be tuned to achieve better results.
 
 ### `Conclusion`
