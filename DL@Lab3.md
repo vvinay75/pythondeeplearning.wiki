@@ -5,7 +5,7 @@ Dataset used IMDB Movie review dataset for sentiment classification
 
 Class Labels : Positive, Negative
 
-Code Link: [https://github.com/vvinay75/pythondeeplearning/blob/master/DL_LABASSIGN-3/Documentation/DL_Lab3_Report.pdf](https://github.com/vvinay75/pythondeeplearning/blob/master/DL_LABASSIGN-3/Documentation/DL_Lab3_Report.pdf)
+Code Link: [https://github.com/vvinay75/pythondeeplearning/blob/master/DL_LABASSIGN-3/Documentation/DL_Lab3_Report.pdf]
 
 Report Link: 
 
