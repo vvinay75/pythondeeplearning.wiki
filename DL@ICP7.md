@@ -4,6 +4,11 @@ The objective of this ICP is to introduce reinforcement learning to students. In
   1).Create a new simple version game for CartPole without considering DQN.
   2).Create a new simple version game for MountainCar without considering DQN And see the difference in the scores.
 
+## `SCREENSHOTS OF CODE:`
+***
+![](https://github.com/vvinay75/pythondeeplearning/blob/master/ICP7/Documentation/CARTCODE.PNG?raw=true)
+![](https://github.com/vvinay75/pythondeeplearning/blob/master/ICP7/Documentation/MOTORCODE.PNG?raw=true)
+
 ## `Code Outputs:`
 ***
 
